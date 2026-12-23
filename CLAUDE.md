@@ -1,6 +1,6 @@
 # corelink-mobile
 
-강지명 (Corelink · Founder & Content Director) 모바일 명함.
+강지명 (Corelink · Founder & Content Director) 모바일 명함. Pages 에는 새 명함 주소로 보내는 이동 페이지와 `card.vcf` 를 배포하고, 인쇄용 명함 생성기를 함께 둔다. 명함 화면은 https://corelink-site.vercel.app/card/ 에 있다. `src/` 화면 소스는 남아 있지만 `index.html` 이 불러오지 않는다.
 Vite + TypeScript + 바닐라 DOM. GitHub Pages 배포.
 
 ## 수정 지점 규칙
@@ -132,4 +132,4 @@ H~N 은 `externals/나는솔로_솔로지옥.png` 를 따른 로고타입 표기
 | `portfolio` | 포트폴리오 섹션이 생긴다. 항목 수에 따라 뒤 카드가 쌓인다 |
 | `bio` | 직함 아래 한 줄 소개가 생긴다 |
 
-QR 은 `siteUrl` 을 담아 빌드 시점에 굽는다. 주소를 바꾸면 QR 도 따라 바뀐다.
+QR 은 `siteUrl` 을 담아 `npm run print` 때 굽는다. 주소를 바꾸면 QR 도 따라 바뀐다.
