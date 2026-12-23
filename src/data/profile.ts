@@ -41,7 +41,7 @@ export const profile: Profile = {
   phone: '010-3991-2579',
   email: 'corelink.mail@gmail.com',
 
-  website: '',
+  website: 'https://corelink-site.vercel.app/',
   kakaoChannelId: '',
   instagram: '',
   youtube: '',
