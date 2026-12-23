@@ -58,5 +58,5 @@ export const profile: Profile = {
 
   portfolio: [],
 
-  siteUrl: 'https://ji-myung.github.io/corelink-mobile/',
+  siteUrl: 'https://corelink-site.vercel.app/card/',
 }

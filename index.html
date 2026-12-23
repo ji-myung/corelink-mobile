@@ -1,40 +1,35 @@
 <!doctype html>
-<html lang="ko" data-theme="dark">
+<!-- 이미 공유된 링크가 계속 동작하도록 남겨 둔 이동용 페이지. 명함 화면 소스는 src/ 에 그대로 있다. -->
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>강지명 | Corelink</title>
     <meta name="description" content="Corelink 강지명 · Founder &amp; Content Director. 병원 마케팅, 숏폼 콘텐츠, 방송 출연자 협업." />
     <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://corelink-site.vercel.app/card/" />
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=https://corelink-site.vercel.app/card/" />
+    </noscript>
 
     <meta property="og:type" content="profile" />
     <meta property="og:title" content="강지명 | Corelink" />
     <meta property="og:description" content="Founder &amp; Content Director" />
-    <meta property="og:url" content="https://ji-myung.github.io/corelink-mobile/" />
+    <meta property="og:url" content="https://corelink-site.vercel.app/card/" />
 
     <link rel="icon" href="/corelink-mobile/favicon.svg" type="image/svg+xml" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500&display=swap"
-    />
-
     <script>
-      // 첫 페인트 전에 테마를 적용해 깜빡임을 막는다. 기본값은 dark.
-      try {
-        var t = localStorage.getItem('theme')
-        document.documentElement.dataset.theme = t === 'light' ? 'light' : 'dark'
-      } catch (e) {}
+      location.replace('https://corelink-site.vercel.app/card/' + location.search + location.hash)
     </script>
+
+    <style>
+      body { margin: 0; padding: 48px 24px; background: #0b0b0b; color: #e8e8e8; font-family: sans-serif; text-align: center; }
+      a { display: inline-block; min-height: 44px; line-height: 44px; color: #d4a855; overflow-wrap: anywhere; }
+    </style>
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <p>명함 주소가 바뀌었습니다.</p>
+    <a href="https://corelink-site.vercel.app/card/">corelink-site.vercel.app/card/</a>
   </body>
 </html>

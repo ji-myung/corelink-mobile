@@ -1,16 +1,11 @@
 # 모바일 명함 · 강지명 (Corelink)
 
-블랙 & 골드 톤의 모바일 최적화 디지털 명함. GitHub Pages 로 서비스한다.
+명함 화면은 https://corelink-site.vercel.app/card/ 에 있다. 이 저장소가 하는 일은 두 가지다.
 
-**라이브:** https://ji-myung.github.io/corelink-mobile/
+1. GitHub Pages 에 새 명함 주소로 보내는 이동 페이지와 `card.vcf` 를 배포한다.
+2. 인쇄용 종이 명함을 만든다 (`npm run print`).
 
-## 기능
-
-- 연락처 저장 (vCard `.vcf`), 전화 걸기, 카카오톡 상담 연결
-- 전화번호·이메일 한 번 탭 복사
-- 인스타그램 / 유튜브 / 홈페이지 링크
-- QR 코드 영역, 명함 링크 공유 (Web Share API)
-- 다크 / 라이트 테마 토글 (기본 다크)
+`src/` 의 명함 화면 소스는 남아 있지만 `index.html` 이 불러오지 않는다.
 
 ## 개발
 

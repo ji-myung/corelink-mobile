@@ -91,7 +91,7 @@ README_인쇄사양.md        이 문서
 
 | 항목 | 값 |
 |---|---|
-| 담긴 내용 | `https://ji-myung.github.io/corelink-mobile/` |
+| 담긴 내용 | `https://corelink-site.vercel.app/card/` |
 | 규격 | {{QR규격}} |
 | 인쇄 크기 | {{QR크기}} |
 | 색 | 어두운 모듈(K 단색) / 밝은 바탕. **반전·색 변경·확대축소 금지** |
@@ -117,6 +117,6 @@ README_인쇄사양.md        이 문서
 | 서비스 | 병원 마케팅 / 숏폼 컨텐츠 / 방송 출연자 협업 |
 | 전화 | 010-3991-2579 |
 | 이메일 | corelink.mail@gmail.com |
-| QR 주소 | https://ji-myung.github.io/corelink-mobile/ |
+| QR 주소 | https://corelink-site.vercel.app/card/ |
 
 내용이 바뀌면 `src/data/profile.ts` 를 고치고 `npm run print` 로 다시 생성합니다.
