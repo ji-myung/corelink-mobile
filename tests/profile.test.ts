@@ -24,7 +24,7 @@ describe('profile 데이터', () => {
     expect(profile.services).toHaveLength(7)
     expect(profile.services.map((s) => s.label)).toEqual([
       '병원 마케팅',
-      '숏폼 컨텐츠',
+      '숏폼 콘텐츠',
       '방송 출연자 협업',
       '협찬',
       '블로그',

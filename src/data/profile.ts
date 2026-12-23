@@ -34,7 +34,7 @@ export interface Profile {
 /** ★ 명함 내용은 전부 여기서 온다. 화면·vCard·공유 문구가 이 값을 따라간다. */
 export const profile: Profile = {
   name: '강지명',
-  title: 'Founder | Content Director',
+  title: 'Founder & Content Director',
   company: 'Corelink',
   bio: '사람과 브랜드를 연결하고, 콘텐츠로 가치를 확장합니다.',
 
@@ -48,7 +48,7 @@ export const profile: Profile = {
 
   services: [
     { label: '병원 마케팅', icon: 'hospital' },
-    { label: '숏폼 컨텐츠', icon: 'play' },
+    { label: '숏폼 콘텐츠', icon: 'play' },
     { label: '방송 출연자 협업', icon: 'users' },
     { label: '협찬', icon: 'gift' },
     { label: '블로그', icon: 'pen' },
