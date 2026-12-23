@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { buildVCard, telHref } from '../src/lib/vcard'
-import type { Profile } from '../src/data/profile'
+import { profile, type Profile } from '../src/data/profile'
 
 const base: Profile = {
   name: '강지명',
@@ -15,7 +15,7 @@ const base: Profile = {
   youtube: '',
   services: [],
   portfolio: [],
-  siteUrl: 'https://ji-myung.github.io/corelink-mobile/',
+  siteUrl: 'https://corelink-site.vercel.app/card/',
 }
 
 const lines = (p: Profile) => buildVCard(p).split('\r\n')
@@ -55,7 +55,7 @@ describe('buildVCard', () => {
   })
 
   it('명함 주소를 URL 로 넣는다', () => {
-    expect(lines(base)).toContain('URL:https://ji-myung.github.io/corelink-mobile/')
+    expect(lines(base)).toContain('URL:https://corelink-site.vercel.app/card/')
   })
 
   it('홈페이지가 비어 있으면 그 줄을 만들지 않는다', () => {
@@ -65,7 +65,7 @@ describe('buildVCard', () => {
   it('홈페이지가 있으면 명함 주소와 함께 넣는다', () => {
     const l = lines({ ...base, website: 'https://corelink.kr' })
     expect(l).toContain('URL:https://corelink.kr')
-    expect(l).toContain('URL:https://ji-myung.github.io/corelink-mobile/')
+    expect(l).toContain('URL:https://corelink-site.vercel.app/card/')
   })
 
   it('제공 서비스를 NOTE 로 요약한다', () => {
@@ -94,6 +94,14 @@ describe('buildVCard', () => {
     for (const line of lines(base)) {
       expect(line.endsWith(':')).toBe(false)
     }
+  })
+})
+
+describe('실제 profile 의 vCard', () => {
+  it('URL 줄은 홈페이지와 명함 주소 두 개이고 중복이 없다', () => {
+    const urls = lines(profile).filter((line) => line.startsWith('URL:'))
+    expect(urls).toEqual([`URL:${profile.website}`, `URL:${profile.siteUrl}`])
+    expect(new Set(urls).size).toBe(urls.length)
   })
 })
 

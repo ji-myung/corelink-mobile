@@ -20,6 +20,10 @@ describe('profile 데이터', () => {
     expect(profile.siteUrl).toMatch(/^https:\/\/.+\/$/)
   })
 
+  it('명함 주소는 새 명함 화면이다', () => {
+    expect(profile.siteUrl).toBe('https://corelink-site.vercel.app/card/')
+  })
+
   it('제공 서비스 7개를 담고 있다', () => {
     expect(profile.services).toHaveLength(7)
     expect(profile.services.map((s) => s.label)).toEqual([
